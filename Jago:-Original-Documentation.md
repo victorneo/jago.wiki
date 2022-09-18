@@ -27,6 +27,42 @@ In case of bugs or comments, contact me via my home page.
 [R. Grothmann, Eichstätt, Germany](http://www.rene-grothmann.de/)
 
 ---
+# Main Features
+
+### IGS Client
+
+- Configurable automatic login using name and password.
+- Graphical user interface for game lists and user lists.
+- Game status, peek (includes all moves), and observer windows.
+- Game variants can be edited while observing or playing.
+
+### Game Viewer and Editor
+
+It can read and write the [Smart Go Format](http://jagoclient.sourceforge.net/Documentation/SGF.html) (SGF), as well as games stored in the [XML format](http://jagoclient.sourceforge.net/Documentation/xml.html).
+
+- Hierarchical game tree with variants.
+- Marks, letters and removals of stones.
+- A big comment window.
+- True color wooden board and shiny stones with shadows available, completely resizable.
+
+### Point to Point Player
+
+JagoClient has a point to point Go protocol using a TCP/IP connection allowing to play games without any server.
+
+- Chat window.
+- Accurate Timings of moves.
+- Store and reload games, when the connection breaks down.
+- You can create a local network of available players.
+
+### Internationalization
+
+JagoClient can use code pages to send local characters to the server, as well as international menus and help texts (thanks to Masamitsu Junji). Current languages are German, English, Russian, Japanese, Chinese, Korean,Polish and Italian.
+
+### Play against a Program
+
+JagoClient can play against programs, which support the [Go Modem Protocol](http://jagoclient.sourceforge.net/Documentation/GnuGo.html), such as GnuGo under Linux or Windows. A version of GnuGo is installed with the Windows version of Jago.
+
+---
 
 # Installation
 
